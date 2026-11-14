@@ -38,7 +38,8 @@ def report(level, where, msg):
 
 
 def sets(e):
-    return e.get("sets") or 0
+    # Carries are "presence required; not counted in sets" in the rulebook.
+    return 0 if e.get("category") == "CARRIES_LOADED" else e.get("sets") or 0
 
 
 def strength_sessions(prog):
@@ -164,15 +165,16 @@ def check(prog):
         if len(mv) > 1:
             report("FAIL", f"day {d}", f"primary changes within cycle: {sorted(mv)}")
 
-    # Accessories rotate between weeks 1-2 and 3-4 (max 1 carry-over per slot).
+    # Accessories rotate once at mid-cycle: after week 2 of 4, after week 3 of 6 (max 1 carry-over per slot).
+    half = weeks // 2
     for d in {day for day, _ in slots}:
-        a = {e["movement"] for s in strength_sessions(prog) if s["dayWithinWeek"] == d and s["week"] <= 2
+        a = {e["movement"] for s in strength_sessions(prog) if s["dayWithinWeek"] == d and s["week"] <= half
              for e in s["strength"] if e["type"] == "accessory"}
-        b = {e["movement"] for s in strength_sessions(prog) if s["dayWithinWeek"] == d and s["week"] >= 3
+        b = {e["movement"] for s in strength_sessions(prog) if s["dayWithinWeek"] == d and s["week"] > half
              for e in s["strength"] if e["type"] == "accessory"}
         carried = a & b
         if len(carried) > 1:
-            report("WARN", f"day {d}", f"{len(carried)} accessories carried from wk1-2 to wk3-4 "
+            report("WARN", f"day {d}", f"{len(carried)} accessories carried from the first to the second half "
                                f"(rule: max 1, unless a PENDING note exempts it): {sorted(carried)}")
 
     volume_table(prog, by_week)

@@ -198,7 +198,7 @@ const ProgramGen = (() => {
   the bone-loading stimulus comes from the take-off; the hard landing is what's banned)
 - All weights in KILOGRAMS
 
-## WEEKLY VOLUME TARGETS (working sets, main-work only)
+## WEEKLY VOLUME TARGETS (working sets, all tiers — primary + secondary + accessory)
 
 GLUTES_HAMSTRINGS    10–12 sets/week, minimum 2 different movements
 UPPER_BACK_ERECTORS   8–10 sets/week, minimum 2 different movements
@@ -212,6 +212,20 @@ PLYOMETRIC (impact)   1 element in EVERY strength session (presence required; se
 
 Total working sets per week (both strength sessions, all tiers): ~52–58 (Block 7 ran ~59 in weeks 2–4) — weekly
 volume stays where the 3-session split had it; the sessions get longer instead.
+
+Targets count ALL tiers since Block 8. Counting primary + secondary only (the 3-session convention) cannot be met
+with two sessions: it needs 40 main-work sets a week, more than 2 primaries + 2–3 secondaries per session can hold.
+With the per-session limits below the real budget is 28 counted sets per session (8 primary + 20 secondary/accessory),
+56 a week, and the targets above add up to 56–58 — so expect one group to land a set under. Accept that and say
+which one in volumeAudit, rather than breaking a per-session limit. Carries are not counted.
+
+---
+
+## BLOCK LENGTH
+Default 6 weeks since Block 8 (4 is still allowed). Week 1 after any break is a reduced re-entry week, which leaves
+a 4-week block only three productive weeks. Accessories rotate ONCE, at mid-cycle: after week 3 of 6 (after week 2
+of 4). Primaries progress across all 6 weeks, e.g. heavy lift 5s -> 4s -> 3s at 65 -> 85%, volume lift 8s -> 6s at
+62.5 -> 77.5%. Anything below that says "weeks 1–2 / weeks 3–4" means first half / second half of the cycle.
 
 ---
 
@@ -259,7 +273,7 @@ the QUAD_DOMINANT day" rule by construction.
 
 ## EXERCISE SELECTION RULES
 
-- Accessory exercises MUST rotate mid-cycle: choose one set of accessories for weeks 1–2 and a DIFFERENT set for weeks 3–4. At most 1 accessory movement may carry over between blocks. This applies per session slot — if Session A uses Bulgarian Split Squat in weeks 1–2, weeks 3–4 must use a different unilateral lower movement (e.g. Reverse Lunge, Step-Up)
+- Accessory exercises MUST rotate mid-cycle: choose one set of accessories for weeks 1–2 and a DIFFERENT set for weeks 3–4. At most 1 accessory movement may carry over between blocks (the quad-endurance accessory in its PENDING note is exempt and does not use up that 1). This applies per session slot — if Session A uses Bulgarian Split Squat in weeks 1–2, weeks 3–4 must use a different unilateral lower movement (e.g. Reverse Lunge, Step-Up)
 - Primary movements (deadlift variants, squat variants, press variants) stay consistent within a cycle for progressive overload
 - Include at least 1 unilateral lower body movement per session
 - Include at least 1 rowing movement per session
@@ -271,73 +285,44 @@ the QUAD_DOMINANT day" rule by construction.
 
 ---
 
-## RESOLVED — shoulder IR progression (Block 7)
-Block 7 added Face Pull back as a real ACCESSORY with working sets (3 sets,
-RPE 7 in weeks 1–2, +1 rep in weeks 3–4) on Wednesday, per the prior pending
-note. The overhead step was originally deferred to Block 8, but on 2026-10-06
-(after Week 1 Session 1) the trainee asked to swap the PUSH primary DB Floor
-Press -> Strict Press for all of Block 7: strict press at 25 kg x8 in metcons
-felt fine on shoulder and elbow. Strict was chosen over Push Press as the
-first overhead step (no ballistic catch, less loaded elbow flexion). When
-building Block 8, ask how Strict Press went (shoulder pinch at lockout? elbow
-in the front rack?): if it went well, Push Press is the planned next step
-(the trainee originally asked for it); if not, step back to landmine.
-(The sleeper-stretch item that used to be here is done — it now lives in the
-weekly mobility session below, which is a better fit than the daily cooldown
-blocks since it isn't time-squeezed.)
+## PENDING FOR NEXT CYCLE (Block 9+) — overhead progression, Push Press check
+Block 7 ran Strict Press as the PUSH primary; on 2026-11-14 the trainee said it went well (no shoulder pinch, no
+elbow trouble), so Block 8 moved to Push Press as the HEAVY press (Wednesday), with DB Bench Press as the volume
+press (Sunday). Face pulls are back in the warm-up only (no accessory slot with two sessions). When building
+Block 9, ask how Push Press went (pinch at lockout? elbow in the front rack? did the bar speed stay crisp?):
+- Went well: keep it another block and keep loading it, or offer a hang power clean / push jerk if she wants one.
+- Not well: step back to Strict Press, or Landmine Press if the shoulder is the problem.
+Delete this section once Block 9 has asked/decided this.
 
-## PENDING FOR NEXT CYCLE (Block 8+) — Trap Bar retirement, revisit viability
-Block 7 (starting 2026-10-04) swapped Conventional Deadlift back in for Trap
-Bar Deadlift — the trainee reported the Trap Bar "problematic to use" for
-roughly the next two months. When building Block 8 (or whichever block
-starts on/after ~2026-11-09), ask whether Trap Bar access/use is viable
-again before deciding to keep Conventional Deadlift or swap back. Also: a
-real conventional 1RM should be logged during Block 7 (was only an ~88 kg
-estimate going in) — use that logged number rather than re-estimating.
-Delete this section once Block 8 has actually asked/decided this.
+(Trap Bar: decided 2026-11-14 — usable again, back as the hinge primary from Block 8. The saved max of 98.5 kg
+dates from August; Block 8 weeks 1–2 re-establish it from logged sets. Nothing left to ask.)
 
-## PENDING FOR NEXT CYCLE (Block 8+) — elbow pain, monitor
-Trainee reported slight elbow pain going into Block 7, unclear cause, worse
-at full elbow flexion — flagged in Block 7 on Pull-Up and the new Face Pull
-accessory (the two biggest end-range-flexion-under-load movements in the
-program) with cautions to stay submaximal and stop on sharp pain, plus a
-few accessory choices this block leaned elbow-friendly where the category
-allowed it (Dead Hang, Zercher/Front-Rack Carry, Bird Dog). When building
-Block 8, ask whether it resolved, is unchanged, or got worse:
-- Resolved: drop the extra cautions, no longer a constraint.
-- Unchanged/worse: keep the same cautions, and if it hasn't improved after
-  a second block of monitoring, that's a stronger signal it warrants an
-  actual look (PT/doctor) rather than continuing to program around it
-  indefinitely — say so plainly rather than just quietly flagging forever.
-Delete this section once resolved, or once escalated to "get it checked"
-and the trainee has confirmed they will.
+## PENDING FOR NEXT CYCLE (Block 9+) — elbow pain, second block of monitoring
+Reported going into Block 7: slight elbow pain, unclear cause, worse at full elbow flexion. Check-in 2026-11-14:
+"better, but still feel a twinge periodically". Block 8 therefore keeps the cautions on Pull-Up (submaximal, stop
+on sharp pain), moves the second pulling day to Lat Pulldown, and keeps face pulls unloaded in the warm-up. When
+building Block 9, ask again:
+- Resolved: drop the cautions, no longer a constraint.
+- Still twinging or worse: that is then two full blocks without resolving — say plainly that it warrants an actual
+  look (PT/doctor) rather than programming around it indefinitely.
+Delete this section once resolved, or once escalated to "get it checked" and the trainee has confirmed they will.
 
-## PENDING FOR NEXT CYCLE (Block 8+) — quad local-endurance deficit
-Block 6 added Spanish Squat (band-anchored, 3 sets x 12, controlled 3–4s
-eccentric, RPE 6–7) as an ACCESSORY after the Back Squat on all four Friday
-sessions; Block 7 continued it (3x12 weeks 1–2, 3x14 weeks 3–4, per the
-standard accessory progression). Trigger: the trainee reported disproportionate quad soreness/
-burning from squat-pattern and unilateral-lower work (lunges, step-ups, air
-bike) despite leg press feeling fine — read as a local muscular-endurance/
-conditioning gap specific to the quads, not a strength deficit, and directly
-caused a missed squat day (a Wednesday metcon with DB lunges left quads too
-fatigued for Friday's Back Squat).
-Unlike normal accessories, do NOT rotate this away after one block:
-1. Keep a quad isolation accessory (Spanish Squat, or leg extension if a
-   machine becomes available) on the QUAD_DOMINANT primary day for at least
-   the next 2–3 cycles — this is a multi-block conditioning fix, not a
-   quick one.
-2. Only taper or drop it once the trainee reports the pattern has actually
-   normalized (squat day no longer missed to residual quad fatigue, lunge/
-   metcon soreness no longer disproportionate) — ask at each cycle review
-   rather than assuming from set/rep numbers alone.
-3. When reviewing metcon content for the next cycle (metcons are trainee-
-   authored, not generated by this rulebook), flag keeping quad-dominant
-   patterns (lunge, squat, step-up) out of self-authored metcons in the 48h
-   before the QUAD_DOMINANT session — that's what caused the missed session
-   above, and the rulebook has no control over metcon content to enforce it.
-Delete this section once the trainee confirms the pattern has normalized and
-the accessory has been dropped/tapered accordingly.
+## PENDING FOR NEXT CYCLE (Block 9+) — quad local-endurance deficit
+Block 6 added Spanish Squat (band-anchored, controlled 3–4s eccentric, RPE 6–7) as an ACCESSORY after the Back
+Squat; Block 7 continued it. Trigger: disproportionate quad soreness/burning from squat-pattern and unilateral-
+lower work (lunges, step-ups, air bike) despite leg press feeling fine — read as a local muscular-endurance gap
+specific to the quads, not a strength deficit; it directly caused a missed squat day.
+Check-in 2026-11-14: "still there". Block 8 keeps it and spreads it over BOTH strength days (3 sets Sunday,
+2 sets Wednesday; reps step up at the mid-cycle rotation) — more frequent, smaller doses.
+Unlike normal accessories, do NOT rotate this away:
+1. Keep a quad isolation accessory (Spanish Squat, or leg extension if a machine becomes available) until the
+   trainee reports the pattern has actually normalized (squat day no longer missed to residual quad fatigue,
+   lunge/metcon soreness no longer disproportionate) — ask at each cycle review rather than assuming from numbers.
+2. If it is STILL unchanged after Block 8 (three blocks of this), the fix isn't working: say so, and change the
+   approach (e.g. higher-rep leg press / cycling intervals for local endurance) instead of a fourth identical block.
+3. Metcons are trainee-authored: remind her to keep quad-dominant patterns (lunge, squat, step-up) out of anything
+   she adds in the 48h before the QUAD_DOMINANT session (Wednesday). The Friday metcon is clear of that by design.
+Delete this section once the trainee confirms the pattern has normalized and the accessory has been tapered.
 
 ---
 
@@ -488,6 +473,10 @@ Metcons are entered by the trainee herself in the app, not generated by you — 
 ## MANDATORY ACCESSORY ELEMENTS (at least once per 2-week block, via ACCESSORY-tier exercises)
 - Wrist/forearm (wrist curls, reverse curls, or rice bucket drill) — category GRIP
 - Balance / proprioception (single-leg stance, perturbation drills) — category BALANCE
+- Since Block 8 (two strength sessions): the working-set budget leaves no accessory slots for these, so they are
+  met outside the working sets instead — balance in EVERY strength warm-up (single-leg stance, tandem walk;
+  progress to eyes closed in the second half), grip in EVERY strength cooldown (dead hang, straight arms) plus the
+  weekly loaded carry. Use a real GRIP/BALANCE accessory only if a slot is genuinely free.
 - (PLYOMETRIC is no longer once per block — it is in every strength session, see BONE LOADING)
 
 ## BONE LOADING (every strength session)

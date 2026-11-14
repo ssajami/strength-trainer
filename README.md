@@ -43,6 +43,7 @@ Program generation happens in Claude Code, not in the browser — this gives the
    ```bash
    python tools/check_cycle.py blockN.json --prev blockN-1.json
    ```
+   Cycles are 6 weeks by default since Block 8 (accessories rotate once, after week 3). Travel or re-entry plans such as `bridge-nov2026.json` are deliberately lighter than the rulebook and are not meant to pass this check.
    Every FAIL gets fixed or consciously accepted, and every PENDING/RESOLVED note in the checklist gets asked about. A rule you accept breaking repeatedly belongs in the rulebook as an explicit exception.
 4. Paste that JSON into **Import New Program** on the home screen and hit **Import Program**.
 
