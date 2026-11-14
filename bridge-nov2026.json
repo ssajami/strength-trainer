@@ -1,0 +1,1389 @@
+{
+  "programName": "Travel Bridge — 3 Weeks (15 Nov – 5 Dec 2026)",
+  "progressionModel": "Re-entry bridge (RPE-based, dumbbells)",
+  "progressionJustification": "Three flexible weeks between Block 7 and Block 8, after two weeks off and with travel ahead. Loads are chosen by feel (RPE), not percentages, because equipment is unknown: week 1 is a gentle re-entry, weeks 2–3 add a set and a little effort. The aim is to arrive at Block 8 on 6 December with tissues re-accustomed to lifting, not to build fitness.",
+  "weeklyVolumeNotes": "Two full-body dumbbell sessions (A and B), one conditioning session and one mobility session per week, on whatever days travel allows — A and B at least a day apart. Minimum useful week: A and B. Every strength session keeps a hinge or squat, a press, a pull, single-leg work and a bone-loading hop or jump. Deliberately below the Block 8 volume targets.",
+  "startDate": "2026-11-15",
+  "weeks": 3,
+  "volumeAudit": [],
+  "commentsUsed": "Requested 2026-11-14: two weeks off for work travel, one light session on 13 Nov, more travel before Block 8 with unknown equipment (assume a cardio machine, some free weights, maybe a pull-up bar).",
+  "sessions": [
+    {
+      "week": 1,
+      "dayWithinWeek": 1,
+      "suggestedDay": "Any day (Session A)",
+      "sessionType": "strength",
+      "label": "Workout 1 for the week starting November 15, 2026",
+      "focus": "A · Hinge + Press, dumbbells — any day this week",
+      "warmup": [
+        {
+          "name": "Any cardio machine, easy",
+          "duration": "5 min",
+          "reps": null,
+          "notes": "Build to a light sweat"
+        },
+        {
+          "name": "Bodyweight glute bridge",
+          "duration": null,
+          "reps": 10,
+          "notes": "Wake the posterior chain"
+        },
+        {
+          "name": "Scapular push-up",
+          "duration": null,
+          "reps": 10,
+          "notes": "Arms straight, only the shoulder blades move"
+        },
+        {
+          "name": "Band pull-apart (if you packed a band)",
+          "duration": null,
+          "reps": 15,
+          "notes": "Skip if no band"
+        },
+        {
+          "name": "Single-leg stance",
+          "duration": "30 s/side",
+          "reps": null,
+          "notes": "Balance work — eyes closed near a wall once it's easy"
+        },
+        {
+          "name": "World's greatest stretch",
+          "duration": null,
+          "reps": 5,
+          "notes": "Per side"
+        }
+      ],
+      "strength": [
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Romanian Deadlift",
+          "category": "GLUTES_HAMSTRINGS",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Heaviest pair of dumbbells available that still fits: RPE 6 — finish every set feeling you had 4 reps left. This is a re-entry week after two weeks off. Hinge at the hip, soft knees, DBs slide down the thighs, flat back. Dumbbells too light? Don't add endless reps: slow the lowering to 3–4 s, add a 2 s pause at the hardest point, or do one side at a time. A barbell or trap bar available? Use it instead, same reps. Short on time, energy or equipment? Do the two primaries and the hops/jumps and stop there (about 20 min) — that keeps the muscle and bone signal. Drop accessories first, never the load on the primaries.",
+          "order": 1
+        },
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Bench Press (or Floor Press)",
+          "category": "PUSH",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Bench if there is one, floor if not. RPE 6 — finish every set feeling you had 4 reps left. This is a re-entry week after two weeks off. Palms facing each other or at 45° keeps the shoulder and elbow happiest. This is the pressing lift you'll do on Sundays in Block 8, so note the weight you used.",
+          "order": 2
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Goblet Squat (3 s lowering)",
+          "category": "QUAD_DOMINANT",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "One DB held at the chest. Slow 3 s down, stand up normally. The slow lowering is deliberate quad-endurance work for the burning-quads issue — it should feel like work, not like pain.",
+          "order": 3
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Single-Arm DB Row",
+          "category": "UPPER_BACK_ERECTORS",
+          "isUnilateral": true,
+          "sets": 2,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Hand and knee on a bench or chair. Pull the elbow to the hip, pause 1 s. Each side. Elbow: stop short of the fully-bent position if you feel the twinge.",
+          "order": 4
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Low Pogo Hops (soft surface)",
+          "category": "PLYOMETRIC",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "Bone loading. Small, quick, stiff-ankle hops on carpet or a mat, barely leaving the floor — 10 contacts per set. Full intent, quiet landings. Stop if the hip or knee complains.",
+          "order": 5
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "Split Squat (DB)",
+          "category": "UNILATERAL_LOWER",
+          "isUnilateral": true,
+          "sets": 2,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 90,
+          "coachingNotes": "Staggered stance, drop the back knee straight down. Bodyweight in week 1, light DBs after. Each leg. RPE 7.",
+          "order": 6
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "Suitcase Carry",
+          "category": "CARRIES_LOADED",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "30 m/side",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "One heavy DB in one hand, walk tall without leaning. No room to walk? March on the spot for 40 s per side.",
+          "order": 7
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Dead Bug",
+          "category": "CORE",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "On your back, lower back pressed into the floor, lower opposite arm and leg slowly. 10 per side.",
+          "order": 8
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Lat stretch (doorway or overhead)",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Hip flexor stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Dead hang (if there's a bar)",
+          "duration": "2 x 20 s",
+          "notes": "Straight arms — grip and shoulder traction, easy on the elbow. Skip if no bar."
+        }
+      ],
+      "sessionNumber": 1
+    },
+    {
+      "week": 1,
+      "dayWithinWeek": 2,
+      "suggestedDay": "Any day (Session B)",
+      "sessionType": "strength",
+      "label": "Workout 2 for the week starting November 15, 2026",
+      "focus": "B · Squat + Overhead + Pull, dumbbells — at least a day after A",
+      "warmup": [
+        {
+          "name": "Any cardio machine, easy",
+          "duration": "5 min",
+          "reps": null,
+          "notes": "Build to a light sweat"
+        },
+        {
+          "name": "Bodyweight squats",
+          "duration": null,
+          "reps": 10,
+          "notes": "Sink to depth"
+        },
+        {
+          "name": "Ankle rock-to-wall",
+          "duration": null,
+          "reps": 8,
+          "notes": "Per side"
+        },
+        {
+          "name": "Band external rotation (if you packed a band)",
+          "duration": null,
+          "reps": 12,
+          "notes": "Per side. Skip if no band"
+        },
+        {
+          "name": "Tandem (heel-to-toe) stance",
+          "duration": "30 s/side",
+          "reps": null,
+          "notes": "Balance work"
+        },
+        {
+          "name": "Empty-hand push press drill",
+          "duration": null,
+          "reps": 8,
+          "notes": "Dip straight down a few cm, drive up fast — rehearsing the timing"
+        }
+      ],
+      "strength": [
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Front Squat",
+          "category": "QUAD_DOMINANT",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Two DBs resting on the shoulders (or one heavy DB goblet-style). RPE 6 — finish every set feeling you had 4 reps left. This is a re-entry week after two weeks off. Sit between the hips, chest tall. Dumbbells too light? Don't add endless reps: slow the lowering to 3–4 s, add a 2 s pause at the hardest point, or do one side at a time. A barbell and rack available? Back squat instead, same reps. Short on time, energy or equipment? Do the two primaries and the hops/jumps and stop there (about 20 min) — that keeps the muscle and bone signal. Drop accessories first, never the load on the primaries.",
+          "order": 1
+        },
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Push Press",
+          "category": "PUSH",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "6",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Practice for Block 8, where Push Press becomes your heavy press. DBs at the shoulders, palms facing in. Short, straight dip (knees forward, torso upright), drive hard with the legs, finish with the arms, lock out with the biceps by the ears. Keep it light and crisp — RPE 6, this is timing practice, not a strength test. Stop on any pinch at the top.",
+          "order": 2
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Glute Bridge / Hip Thrust (DB on hips)",
+          "category": "GLUTES_HAMSTRINGS",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "12",
+          "percentOfMax": null,
+          "restSeconds": 90,
+          "coachingNotes": "Shoulders on a bench or the floor, heaviest DB across the hips, 2 s squeeze at the top. Too light? Do it one leg at a time.",
+          "order": 3
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Pull-Up (band-assisted) or Lat Pulldown",
+          "category": "VERTICAL_PULL",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "5",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Bar available: band-assisted pull-ups or slow feet-supported pull-ups, RPE 6–7, stop on any sharp elbow pain. Pulldown machine: 8–10 reps instead. Neither: do a second rowing movement (bent-over two-DB row, 10 reps).",
+          "order": 4
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Jump-Up onto a Low Step, Step Down",
+          "category": "PLYOMETRIC",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "5",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "Bone loading. Step or sturdy box no higher than 30 cm (a stair works). Jump up with full intent, land softly, always STEP down. No suitable step? Repeat the pogo hops from Session A.",
+          "order": 5
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "DB Step-Up",
+          "category": "UNILATERAL_LOWER",
+          "isUnilateral": true,
+          "sets": 2,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 90,
+          "coachingNotes": "Bench, chair or stair. Drive through the whole foot of the top leg, lower under control. Bodyweight in week 1. Each leg.",
+          "order": 6
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "Wall Sit",
+          "category": "QUAD_DOMINANT",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "30 s hold",
+          "percentOfMax": null,
+          "restSeconds": 75,
+          "coachingNotes": "Travel stand-in for the Spanish Squat: back flat on a wall, thighs parallel, hold. Quad-endurance work. If you packed a band and have a post, do Spanish Squats 2 x 12 instead.",
+          "order": 7
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Side Plank",
+          "category": "CORE",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "25 s hold/side",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "On the forearm, straight line from head to feet. Knees down if needed.",
+          "order": 8
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Couch stretch (hip flexor)",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Pigeon or figure-4 stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Child's pose reaching lat stretch",
+          "duration": "30 s",
+          "notes": null
+        }
+      ],
+      "sessionNumber": 2
+    },
+    {
+      "week": 1,
+      "dayWithinWeek": 3,
+      "suggestedDay": "Any day (Conditioning)",
+      "sessionType": "metcon",
+      "label": "Workout 3 for the week starting November 15, 2026",
+      "focus": "Conditioning — 25–35 min, cardio machine + light weights",
+      "warmup": [
+        {
+          "name": "Any cardio machine, easy",
+          "duration": "5 min",
+          "reps": null,
+          "notes": null
+        },
+        {
+          "name": "Leg swings + arm circles",
+          "duration": null,
+          "reps": 10,
+          "notes": "Each direction"
+        },
+        {
+          "name": "Bodyweight squats",
+          "duration": null,
+          "reps": 10,
+          "notes": null
+        }
+      ],
+      "strength": [],
+      "metconText": "Suggested default — replace with your own if you like.\n\n25 min steady on any machine (bike, stairs, rower, elliptical).\nPace: you can still speak in full sentences.\n\nThen 3 easy rounds:\n10 DB or KB swings (or DB deadlifts)\n8 push-ups (hands elevated if needed)\n30 s plank",
+      "mobility": [
+        {
+          "name": "Hip flexor stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Lat stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Calf stretch",
+          "duration": "30 s/side",
+          "notes": null
+        }
+      ],
+      "sessionNumber": 3
+    },
+    {
+      "week": 1,
+      "dayWithinWeek": 4,
+      "suggestedDay": "Any day (hotel-room friendly)",
+      "sessionType": "mobility",
+      "label": "Workout 4 for the week starting November 15, 2026",
+      "focus": "Weekly Mobility — Shoulder IR, Thoracic Spine, Hips",
+      "warmup": [
+        {
+          "name": "Easy walk or bike",
+          "duration": "5 min",
+          "reps": null,
+          "notes": "Raise tissue temperature before stretching"
+        },
+        {
+          "name": "Cat-Cow",
+          "duration": null,
+          "reps": 8,
+          "notes": "Gentle spinal warm-up"
+        }
+      ],
+      "strength": [],
+      "mobility": [
+        {
+          "name": "Sleeper stretch",
+          "duration": "2 x 45 s/side",
+          "notes": "Lie on your side, shoulder + elbow at 90°, gently rotate the forearm down toward the floor with the OTHER hand — stop at a stretch, not pain. Targets posterior capsule tightness, the usual cause of limited internal rotation."
+        },
+        {
+          "name": "Thoracic extension over foam roller",
+          "duration": "2 x 60 s",
+          "notes": "Roller across mid-back, hands behind head, gently extend over it. No roller (hotel)? Use a tightly rolled towel or the back of a chair."
+        },
+        {
+          "name": "Shoulder CARs (controlled articular rotations)",
+          "duration": "2 x 5 slow reps/side",
+          "notes": "Slow, full-range shoulder circles, standing tall, no weight — you control the range. Stay pain-free."
+        },
+        {
+          "name": "Couch stretch (hip flexor)",
+          "duration": "2 x 45 s/side",
+          "notes": "Back knee down against a couch/wall, squeeze the glute — offsets the weekly hip-hinge volume."
+        },
+        {
+          "name": "Cross-body shoulder stretch",
+          "duration": "2 x 30 s/side",
+          "notes": "Pull the arm across the chest with the other hand, posterior capsule."
+        },
+        {
+          "name": "90/90 hip switch",
+          "duration": "2 x 8/side",
+          "notes": "Controlled hip internal/external rotation, both directions."
+        },
+        {
+          "name": "Calf/ankle wall stretch",
+          "duration": "2 x 30 s/side",
+          "notes": "Knee to wall, heel down — ankle dorsiflexion supports squat depth and balance."
+        },
+        {
+          "name": "Single-leg balance hold",
+          "duration": "2 x 30 s/side",
+          "notes": "Eyes open. Progress toward eyes closed as it gets easy."
+        },
+        {
+          "name": "Reminder",
+          "duration": "—",
+          "notes": "Stretch discomfort is fine; sharp or pinching pain is not. Pain that persists (not just stiffness) is a reason to see a physio, not to push through."
+        }
+      ],
+      "sessionNumber": 4
+    },
+    {
+      "week": 2,
+      "dayWithinWeek": 1,
+      "suggestedDay": "Any day (Session A)",
+      "sessionType": "strength",
+      "label": "Workout 1 for the week starting November 22, 2026",
+      "focus": "A · Hinge + Press, dumbbells — any day this week",
+      "warmup": [
+        {
+          "name": "Any cardio machine, easy",
+          "duration": "5 min",
+          "reps": null,
+          "notes": "Build to a light sweat"
+        },
+        {
+          "name": "Bodyweight glute bridge",
+          "duration": null,
+          "reps": 10,
+          "notes": "Wake the posterior chain"
+        },
+        {
+          "name": "Scapular push-up",
+          "duration": null,
+          "reps": 10,
+          "notes": "Arms straight, only the shoulder blades move"
+        },
+        {
+          "name": "Band pull-apart (if you packed a band)",
+          "duration": null,
+          "reps": 15,
+          "notes": "Skip if no band"
+        },
+        {
+          "name": "Single-leg stance",
+          "duration": "30 s/side",
+          "reps": null,
+          "notes": "Balance work — eyes closed near a wall once it's easy"
+        },
+        {
+          "name": "World's greatest stretch",
+          "duration": null,
+          "reps": 5,
+          "notes": "Per side"
+        }
+      ],
+      "strength": [
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Romanian Deadlift",
+          "category": "GLUTES_HAMSTRINGS",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Heaviest pair of dumbbells available that still fits: RPE 7 — about 3 reps left in the tank. Hinge at the hip, soft knees, DBs slide down the thighs, flat back. Dumbbells too light? Don't add endless reps: slow the lowering to 3–4 s, add a 2 s pause at the hardest point, or do one side at a time. A barbell or trap bar available? Use it instead, same reps. Short on time, energy or equipment? Do the two primaries and the hops/jumps and stop there (about 20 min) — that keeps the muscle and bone signal. Drop accessories first, never the load on the primaries.",
+          "order": 1
+        },
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Bench Press (or Floor Press)",
+          "category": "PUSH",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Bench if there is one, floor if not. RPE 7 — about 3 reps left in the tank. Palms facing each other or at 45° keeps the shoulder and elbow happiest. This is the pressing lift you'll do on Sundays in Block 8, so note the weight you used.",
+          "order": 2
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Goblet Squat (3 s lowering)",
+          "category": "QUAD_DOMINANT",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "One DB held at the chest. Slow 3 s down, stand up normally. The slow lowering is deliberate quad-endurance work for the burning-quads issue — it should feel like work, not like pain.",
+          "order": 3
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Single-Arm DB Row",
+          "category": "UPPER_BACK_ERECTORS",
+          "isUnilateral": true,
+          "sets": 3,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Hand and knee on a bench or chair. Pull the elbow to the hip, pause 1 s. Each side. Elbow: stop short of the fully-bent position if you feel the twinge.",
+          "order": 4
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Low Pogo Hops (soft surface)",
+          "category": "PLYOMETRIC",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "Bone loading. Small, quick, stiff-ankle hops on carpet or a mat, barely leaving the floor — 10 contacts per set. Full intent, quiet landings. Stop if the hip or knee complains.",
+          "order": 5
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "Split Squat (DB)",
+          "category": "UNILATERAL_LOWER",
+          "isUnilateral": true,
+          "sets": 2,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 90,
+          "coachingNotes": "Staggered stance, drop the back knee straight down. Bodyweight in week 1, light DBs after. Each leg. RPE 7.",
+          "order": 6
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "Suitcase Carry",
+          "category": "CARRIES_LOADED",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "30 m/side",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "One heavy DB in one hand, walk tall without leaning. No room to walk? March on the spot for 40 s per side.",
+          "order": 7
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Dead Bug",
+          "category": "CORE",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "On your back, lower back pressed into the floor, lower opposite arm and leg slowly. 10 per side.",
+          "order": 8
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Lat stretch (doorway or overhead)",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Hip flexor stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Dead hang (if there's a bar)",
+          "duration": "2 x 20 s",
+          "notes": "Straight arms — grip and shoulder traction, easy on the elbow. Skip if no bar."
+        }
+      ],
+      "sessionNumber": 5
+    },
+    {
+      "week": 2,
+      "dayWithinWeek": 2,
+      "suggestedDay": "Any day (Session B)",
+      "sessionType": "strength",
+      "label": "Workout 2 for the week starting November 22, 2026",
+      "focus": "B · Squat + Overhead + Pull, dumbbells — at least a day after A",
+      "warmup": [
+        {
+          "name": "Any cardio machine, easy",
+          "duration": "5 min",
+          "reps": null,
+          "notes": "Build to a light sweat"
+        },
+        {
+          "name": "Bodyweight squats",
+          "duration": null,
+          "reps": 10,
+          "notes": "Sink to depth"
+        },
+        {
+          "name": "Ankle rock-to-wall",
+          "duration": null,
+          "reps": 8,
+          "notes": "Per side"
+        },
+        {
+          "name": "Band external rotation (if you packed a band)",
+          "duration": null,
+          "reps": 12,
+          "notes": "Per side. Skip if no band"
+        },
+        {
+          "name": "Tandem (heel-to-toe) stance",
+          "duration": "30 s/side",
+          "reps": null,
+          "notes": "Balance work"
+        },
+        {
+          "name": "Empty-hand push press drill",
+          "duration": null,
+          "reps": 8,
+          "notes": "Dip straight down a few cm, drive up fast — rehearsing the timing"
+        }
+      ],
+      "strength": [
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Front Squat",
+          "category": "QUAD_DOMINANT",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Two DBs resting on the shoulders (or one heavy DB goblet-style). RPE 7 — about 3 reps left in the tank. Sit between the hips, chest tall. Dumbbells too light? Don't add endless reps: slow the lowering to 3–4 s, add a 2 s pause at the hardest point, or do one side at a time. A barbell and rack available? Back squat instead, same reps. Short on time, energy or equipment? Do the two primaries and the hops/jumps and stop there (about 20 min) — that keeps the muscle and bone signal. Drop accessories first, never the load on the primaries.",
+          "order": 1
+        },
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Push Press",
+          "category": "PUSH",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "6",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Practice for Block 8, where Push Press becomes your heavy press. DBs at the shoulders, palms facing in. Short, straight dip (knees forward, torso upright), drive hard with the legs, finish with the arms, lock out with the biceps by the ears. Keep it light and crisp — RPE 6, this is timing practice, not a strength test. Stop on any pinch at the top.",
+          "order": 2
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Glute Bridge / Hip Thrust (DB on hips)",
+          "category": "GLUTES_HAMSTRINGS",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "12",
+          "percentOfMax": null,
+          "restSeconds": 90,
+          "coachingNotes": "Shoulders on a bench or the floor, heaviest DB across the hips, 2 s squeeze at the top. Too light? Do it one leg at a time.",
+          "order": 3
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Pull-Up (band-assisted) or Lat Pulldown",
+          "category": "VERTICAL_PULL",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "5",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Bar available: band-assisted pull-ups or slow feet-supported pull-ups, RPE 6–7, stop on any sharp elbow pain. Pulldown machine: 8–10 reps instead. Neither: do a second rowing movement (bent-over two-DB row, 10 reps).",
+          "order": 4
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Jump-Up onto a Low Step, Step Down",
+          "category": "PLYOMETRIC",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "5",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "Bone loading. Step or sturdy box no higher than 30 cm (a stair works). Jump up with full intent, land softly, always STEP down. No suitable step? Repeat the pogo hops from Session A.",
+          "order": 5
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "DB Step-Up",
+          "category": "UNILATERAL_LOWER",
+          "isUnilateral": true,
+          "sets": 2,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 90,
+          "coachingNotes": "Bench, chair or stair. Drive through the whole foot of the top leg, lower under control. Bodyweight in week 1. Each leg.",
+          "order": 6
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "Wall Sit",
+          "category": "QUAD_DOMINANT",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "35 s hold",
+          "percentOfMax": null,
+          "restSeconds": 75,
+          "coachingNotes": "Travel stand-in for the Spanish Squat: back flat on a wall, thighs parallel, hold. Quad-endurance work. If you packed a band and have a post, do Spanish Squats 2 x 12 instead.",
+          "order": 7
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Side Plank",
+          "category": "CORE",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "25 s hold/side",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "On the forearm, straight line from head to feet. Knees down if needed.",
+          "order": 8
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Couch stretch (hip flexor)",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Pigeon or figure-4 stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Child's pose reaching lat stretch",
+          "duration": "30 s",
+          "notes": null
+        }
+      ],
+      "sessionNumber": 6
+    },
+    {
+      "week": 2,
+      "dayWithinWeek": 3,
+      "suggestedDay": "Any day (Conditioning)",
+      "sessionType": "metcon",
+      "label": "Workout 3 for the week starting November 22, 2026",
+      "focus": "Conditioning — 25–35 min, cardio machine + light weights",
+      "warmup": [
+        {
+          "name": "Any cardio machine, easy",
+          "duration": "5 min",
+          "reps": null,
+          "notes": null
+        },
+        {
+          "name": "Leg swings + arm circles",
+          "duration": null,
+          "reps": 10,
+          "notes": "Each direction"
+        },
+        {
+          "name": "Bodyweight squats",
+          "duration": null,
+          "reps": 10,
+          "notes": null
+        }
+      ],
+      "strength": [],
+      "metconText": "Suggested default — replace with your own if you like.\n\nAny machine:\n5 min easy\n8 x (1 min hard / 1 min easy)\n5 min easy\n\nThen 4 rounds, steady pace:\n10 DB or KB swings\n10 step-ups per leg (low step, step down)\n10 DB push press (light)",
+      "mobility": [
+        {
+          "name": "Hip flexor stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Lat stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Calf stretch",
+          "duration": "30 s/side",
+          "notes": null
+        }
+      ],
+      "sessionNumber": 7
+    },
+    {
+      "week": 2,
+      "dayWithinWeek": 4,
+      "suggestedDay": "Any day (hotel-room friendly)",
+      "sessionType": "mobility",
+      "label": "Workout 4 for the week starting November 22, 2026",
+      "focus": "Weekly Mobility — Shoulder IR, Thoracic Spine, Hips",
+      "warmup": [
+        {
+          "name": "Easy walk or bike",
+          "duration": "5 min",
+          "reps": null,
+          "notes": "Raise tissue temperature before stretching"
+        },
+        {
+          "name": "Cat-Cow",
+          "duration": null,
+          "reps": 8,
+          "notes": "Gentle spinal warm-up"
+        }
+      ],
+      "strength": [],
+      "mobility": [
+        {
+          "name": "Sleeper stretch",
+          "duration": "2 x 45 s/side",
+          "notes": "Lie on your side, shoulder + elbow at 90°, gently rotate the forearm down toward the floor with the OTHER hand — stop at a stretch, not pain. Targets posterior capsule tightness, the usual cause of limited internal rotation."
+        },
+        {
+          "name": "Thoracic extension over foam roller",
+          "duration": "2 x 60 s",
+          "notes": "Roller across mid-back, hands behind head, gently extend over it. No roller (hotel)? Use a tightly rolled towel or the back of a chair."
+        },
+        {
+          "name": "Shoulder CARs (controlled articular rotations)",
+          "duration": "2 x 5 slow reps/side",
+          "notes": "Slow, full-range shoulder circles, standing tall, no weight — you control the range. Stay pain-free."
+        },
+        {
+          "name": "Couch stretch (hip flexor)",
+          "duration": "2 x 45 s/side",
+          "notes": "Back knee down against a couch/wall, squeeze the glute — offsets the weekly hip-hinge volume."
+        },
+        {
+          "name": "Cross-body shoulder stretch",
+          "duration": "2 x 30 s/side",
+          "notes": "Pull the arm across the chest with the other hand, posterior capsule."
+        },
+        {
+          "name": "90/90 hip switch",
+          "duration": "2 x 8/side",
+          "notes": "Controlled hip internal/external rotation, both directions."
+        },
+        {
+          "name": "Calf/ankle wall stretch",
+          "duration": "2 x 30 s/side",
+          "notes": "Knee to wall, heel down — ankle dorsiflexion supports squat depth and balance."
+        },
+        {
+          "name": "Single-leg balance hold",
+          "duration": "2 x 30 s/side",
+          "notes": "Eyes open. Progress toward eyes closed as it gets easy."
+        },
+        {
+          "name": "Reminder",
+          "duration": "—",
+          "notes": "Stretch discomfort is fine; sharp or pinching pain is not. Pain that persists (not just stiffness) is a reason to see a physio, not to push through."
+        }
+      ],
+      "sessionNumber": 8
+    },
+    {
+      "week": 3,
+      "dayWithinWeek": 1,
+      "suggestedDay": "Any day (Session A)",
+      "sessionType": "strength",
+      "label": "Workout 1 for the week starting November 29, 2026",
+      "focus": "A · Hinge + Press, dumbbells — any day this week",
+      "warmup": [
+        {
+          "name": "Any cardio machine, easy",
+          "duration": "5 min",
+          "reps": null,
+          "notes": "Build to a light sweat"
+        },
+        {
+          "name": "Bodyweight glute bridge",
+          "duration": null,
+          "reps": 10,
+          "notes": "Wake the posterior chain"
+        },
+        {
+          "name": "Scapular push-up",
+          "duration": null,
+          "reps": 10,
+          "notes": "Arms straight, only the shoulder blades move"
+        },
+        {
+          "name": "Band pull-apart (if you packed a band)",
+          "duration": null,
+          "reps": 15,
+          "notes": "Skip if no band"
+        },
+        {
+          "name": "Single-leg stance",
+          "duration": "30 s/side",
+          "reps": null,
+          "notes": "Balance work — eyes closed near a wall once it's easy"
+        },
+        {
+          "name": "World's greatest stretch",
+          "duration": null,
+          "reps": 5,
+          "notes": "Per side"
+        }
+      ],
+      "strength": [
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Romanian Deadlift",
+          "category": "GLUTES_HAMSTRINGS",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "9",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Heaviest pair of dumbbells available that still fits: RPE 7–8 on the primaries, 2–3 reps left. Do the last strength session of this week no later than Thursday 3 Dec so you start Block 8 fresh on Sunday. Hinge at the hip, soft knees, DBs slide down the thighs, flat back. Dumbbells too light? Don't add endless reps: slow the lowering to 3–4 s, add a 2 s pause at the hardest point, or do one side at a time. A barbell or trap bar available? Use it instead, same reps. Short on time, energy or equipment? Do the two primaries and the hops/jumps and stop there (about 20 min) — that keeps the muscle and bone signal. Drop accessories first, never the load on the primaries.",
+          "order": 1
+        },
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Bench Press (or Floor Press)",
+          "category": "PUSH",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "9",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Bench if there is one, floor if not. RPE 7–8 on the primaries, 2–3 reps left. Do the last strength session of this week no later than Thursday 3 Dec so you start Block 8 fresh on Sunday. Palms facing each other or at 45° keeps the shoulder and elbow happiest. This is the pressing lift you'll do on Sundays in Block 8, so note the weight you used.",
+          "order": 2
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Goblet Squat (3 s lowering)",
+          "category": "QUAD_DOMINANT",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "One DB held at the chest. Slow 3 s down, stand up normally. The slow lowering is deliberate quad-endurance work for the burning-quads issue — it should feel like work, not like pain.",
+          "order": 3
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Single-Arm DB Row",
+          "category": "UPPER_BACK_ERECTORS",
+          "isUnilateral": true,
+          "sets": 3,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Hand and knee on a bench or chair. Pull the elbow to the hip, pause 1 s. Each side. Elbow: stop short of the fully-bent position if you feel the twinge.",
+          "order": 4
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Low Pogo Hops (soft surface)",
+          "category": "PLYOMETRIC",
+          "isUnilateral": false,
+          "sets": 4,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "Bone loading. Small, quick, stiff-ankle hops on carpet or a mat, barely leaving the floor — 10 contacts per set. Full intent, quiet landings. Stop if the hip or knee complains.",
+          "order": 5
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "Split Squat (DB)",
+          "category": "UNILATERAL_LOWER",
+          "isUnilateral": true,
+          "sets": 3,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 90,
+          "coachingNotes": "Staggered stance, drop the back knee straight down. Bodyweight in week 1, light DBs after. Each leg. RPE 7.",
+          "order": 6
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "Suitcase Carry",
+          "category": "CARRIES_LOADED",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "30 m/side",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "One heavy DB in one hand, walk tall without leaning. No room to walk? March on the spot for 40 s per side.",
+          "order": 7
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Dead Bug",
+          "category": "CORE",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "10",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "On your back, lower back pressed into the floor, lower opposite arm and leg slowly. 10 per side.",
+          "order": 8
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Lat stretch (doorway or overhead)",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Hip flexor stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Dead hang (if there's a bar)",
+          "duration": "2 x 20 s",
+          "notes": "Straight arms — grip and shoulder traction, easy on the elbow. Skip if no bar."
+        }
+      ],
+      "sessionNumber": 9
+    },
+    {
+      "week": 3,
+      "dayWithinWeek": 2,
+      "suggestedDay": "Any day (Session B)",
+      "sessionType": "strength",
+      "label": "Workout 2 for the week starting November 29, 2026",
+      "focus": "B · Squat + Overhead + Pull, dumbbells — at least a day after A",
+      "warmup": [
+        {
+          "name": "Any cardio machine, easy",
+          "duration": "5 min",
+          "reps": null,
+          "notes": "Build to a light sweat"
+        },
+        {
+          "name": "Bodyweight squats",
+          "duration": null,
+          "reps": 10,
+          "notes": "Sink to depth"
+        },
+        {
+          "name": "Ankle rock-to-wall",
+          "duration": null,
+          "reps": 8,
+          "notes": "Per side"
+        },
+        {
+          "name": "Band external rotation (if you packed a band)",
+          "duration": null,
+          "reps": 12,
+          "notes": "Per side. Skip if no band"
+        },
+        {
+          "name": "Tandem (heel-to-toe) stance",
+          "duration": "30 s/side",
+          "reps": null,
+          "notes": "Balance work"
+        },
+        {
+          "name": "Empty-hand push press drill",
+          "duration": null,
+          "reps": 8,
+          "notes": "Dip straight down a few cm, drive up fast — rehearsing the timing"
+        }
+      ],
+      "strength": [
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Front Squat",
+          "category": "QUAD_DOMINANT",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "9",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Two DBs resting on the shoulders (or one heavy DB goblet-style). RPE 7–8 on the primaries, 2–3 reps left. Do the last strength session of this week no later than Thursday 3 Dec so you start Block 8 fresh on Sunday. Sit between the hips, chest tall. Dumbbells too light? Don't add endless reps: slow the lowering to 3–4 s, add a 2 s pause at the hardest point, or do one side at a time. A barbell and rack available? Back squat instead, same reps. Short on time, energy or equipment? Do the two primaries and the hops/jumps and stop there (about 20 min) — that keeps the muscle and bone signal. Drop accessories first, never the load on the primaries.",
+          "order": 1
+        },
+        {
+          "type": "primary",
+          "supersetGroup": null,
+          "movement": "DB Push Press",
+          "category": "PUSH",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "6",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Practice for Block 8, where Push Press becomes your heavy press. DBs at the shoulders, palms facing in. Short, straight dip (knees forward, torso upright), drive hard with the legs, finish with the arms, lock out with the biceps by the ears. Keep it light and crisp — RPE 6, this is timing practice, not a strength test. Stop on any pinch at the top.",
+          "order": 2
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Glute Bridge / Hip Thrust (DB on hips)",
+          "category": "GLUTES_HAMSTRINGS",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "12",
+          "percentOfMax": null,
+          "restSeconds": 90,
+          "coachingNotes": "Shoulders on a bench or the floor, heaviest DB across the hips, 2 s squeeze at the top. Too light? Do it one leg at a time.",
+          "order": 3
+        },
+        {
+          "type": "secondary",
+          "supersetGroup": "A",
+          "movement": "Pull-Up (band-assisted) or Lat Pulldown",
+          "category": "VERTICAL_PULL",
+          "isUnilateral": false,
+          "sets": 3,
+          "reps": "5",
+          "percentOfMax": null,
+          "restSeconds": 120,
+          "coachingNotes": "Bar available: band-assisted pull-ups or slow feet-supported pull-ups, RPE 6–7, stop on any sharp elbow pain. Pulldown machine: 8–10 reps instead. Neither: do a second rowing movement (bent-over two-DB row, 10 reps).",
+          "order": 4
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Jump-Up onto a Low Step, Step Down",
+          "category": "PLYOMETRIC",
+          "isUnilateral": false,
+          "sets": 4,
+          "reps": "5",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "Bone loading. Step or sturdy box no higher than 30 cm (a stair works). Jump up with full intent, land softly, always STEP down. No suitable step? Repeat the pogo hops from Session A.",
+          "order": 5
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "DB Step-Up",
+          "category": "UNILATERAL_LOWER",
+          "isUnilateral": true,
+          "sets": 3,
+          "reps": "8",
+          "percentOfMax": null,
+          "restSeconds": 90,
+          "coachingNotes": "Bench, chair or stair. Drive through the whole foot of the top leg, lower under control. Bodyweight in week 1. Each leg.",
+          "order": 6
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": "B",
+          "movement": "Wall Sit",
+          "category": "QUAD_DOMINANT",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "40 s hold",
+          "percentOfMax": null,
+          "restSeconds": 75,
+          "coachingNotes": "Travel stand-in for the Spanish Squat: back flat on a wall, thighs parallel, hold. Quad-endurance work. If you packed a band and have a post, do Spanish Squats 2 x 12 instead.",
+          "order": 7
+        },
+        {
+          "type": "accessory",
+          "supersetGroup": null,
+          "movement": "Side Plank",
+          "category": "CORE",
+          "isUnilateral": false,
+          "sets": 2,
+          "reps": "25 s hold/side",
+          "percentOfMax": null,
+          "restSeconds": 60,
+          "coachingNotes": "On the forearm, straight line from head to feet. Knees down if needed.",
+          "order": 8
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Couch stretch (hip flexor)",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Pigeon or figure-4 stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Child's pose reaching lat stretch",
+          "duration": "30 s",
+          "notes": null
+        }
+      ],
+      "sessionNumber": 10
+    },
+    {
+      "week": 3,
+      "dayWithinWeek": 3,
+      "suggestedDay": "Any day (Conditioning)",
+      "sessionType": "metcon",
+      "label": "Workout 3 for the week starting November 29, 2026",
+      "focus": "Conditioning — 25–35 min, cardio machine + light weights",
+      "warmup": [
+        {
+          "name": "Any cardio machine, easy",
+          "duration": "5 min",
+          "reps": null,
+          "notes": null
+        },
+        {
+          "name": "Leg swings + arm circles",
+          "duration": null,
+          "reps": 10,
+          "notes": "Each direction"
+        },
+        {
+          "name": "Bodyweight squats",
+          "duration": null,
+          "reps": 10,
+          "notes": null
+        }
+      ],
+      "strength": [],
+      "metconText": "Suggested default — replace with your own if you like.\n\nAny machine:\n5 min easy\n5 x (3 min moderately hard / 2 min easy)\n5 min easy\n\nThen 10 min AMRAP, steady pace:\n8 DB or KB swings\n8 ring/TRX rows or DB rows per side\n8 air squats\n20 m farmer carry",
+      "mobility": [
+        {
+          "name": "Hip flexor stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Lat stretch",
+          "duration": "30 s/side",
+          "notes": null
+        },
+        {
+          "name": "Calf stretch",
+          "duration": "30 s/side",
+          "notes": null
+        }
+      ],
+      "sessionNumber": 11
+    },
+    {
+      "week": 3,
+      "dayWithinWeek": 4,
+      "suggestedDay": "Any day (hotel-room friendly)",
+      "sessionType": "mobility",
+      "label": "Workout 4 for the week starting November 29, 2026",
+      "focus": "Weekly Mobility — Shoulder IR, Thoracic Spine, Hips",
+      "warmup": [
+        {
+          "name": "Easy walk or bike",
+          "duration": "5 min",
+          "reps": null,
+          "notes": "Raise tissue temperature before stretching"
+        },
+        {
+          "name": "Cat-Cow",
+          "duration": null,
+          "reps": 8,
+          "notes": "Gentle spinal warm-up"
+        }
+      ],
+      "strength": [],
+      "mobility": [
+        {
+          "name": "Sleeper stretch",
+          "duration": "2 x 45 s/side",
+          "notes": "Lie on your side, shoulder + elbow at 90°, gently rotate the forearm down toward the floor with the OTHER hand — stop at a stretch, not pain. Targets posterior capsule tightness, the usual cause of limited internal rotation."
+        },
+        {
+          "name": "Thoracic extension over foam roller",
+          "duration": "2 x 60 s",
+          "notes": "Roller across mid-back, hands behind head, gently extend over it. No roller (hotel)? Use a tightly rolled towel or the back of a chair."
+        },
+        {
+          "name": "Shoulder CARs (controlled articular rotations)",
+          "duration": "2 x 5 slow reps/side",
+          "notes": "Slow, full-range shoulder circles, standing tall, no weight — you control the range. Stay pain-free."
+        },
+        {
+          "name": "Couch stretch (hip flexor)",
+          "duration": "2 x 45 s/side",
+          "notes": "Back knee down against a couch/wall, squeeze the glute — offsets the weekly hip-hinge volume."
+        },
+        {
+          "name": "Pigeon stretch",
+          "duration": "2 x 45 s/side",
+          "notes": "Deeper hip external rotation than 90/90 — ease in, don't force it."
+        },
+        {
+          "name": "Adductor rock-back",
+          "duration": "2 x 8/side",
+          "notes": "Wide stance on hands and knees, rock the hips back over one leg — supports squat depth."
+        },
+        {
+          "name": "Standing quad stretch",
+          "duration": "2 x 30 s/side",
+          "notes": "Hold onto something for balance if needed."
+        },
+        {
+          "name": "Single-leg balance hold, eyes closed",
+          "duration": "2 x 30 s/side",
+          "notes": "Stand next to a wall or counter. Harder balance challenge, same fall-prevention purpose."
+        },
+        {
+          "name": "Reminder",
+          "duration": "—",
+          "notes": "Stretch discomfort is fine; sharp or pinching pain is not. Pain that persists (not just stiffness) is a reason to see a physio, not to push through."
+        }
+      ],
+      "sessionNumber": 12
+    }
+  ]
+}
