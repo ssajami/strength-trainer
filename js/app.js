@@ -339,15 +339,14 @@ function renderVolumeAudit() {
     { cat: 'CARRIES_LOADED',      label: '1–2×',  min: 1,  max: 2, presence: true },
   ];
 
-  // Per-session set counts by category.
-  // CORE and UNILATERAL_LOWER count all tiers; everything else counts primary + secondary only.
-  const ALL_TIERS = new Set(['CORE', 'UNILATERAL_LOWER']);
+  // Per-session set counts by category (which tiers count: see countsTowardVolume).
+  const allTiers = countsAllTiers(weekSessions);
   const catSets = {};
   weekSessions.forEach((s, si) => {
     (s.strength || []).forEach(e => {
       const cat = e.category;
       if (!cat) return;
-      if (!ALL_TIERS.has(cat) && !['primary', 'main', 'secondary'].includes(e.type)) return;
+      if (!countsTowardVolume(e, allTiers)) return;
       if (!catSets[cat]) catSets[cat] = Array(weekSessions.length).fill(0);
       catSets[cat][si] += (e.sets || 0);
     });
@@ -411,12 +410,26 @@ function renderVolumeAudit() {
 
 const ALL_TIERS_CATS = new Set(['CORE', 'UNILATERAL_LOWER']);
 
+// Programs from Block 8 on (two strength days, sessions tagged with
+// sessionType) count every working set toward the weekly targets, matching the
+// rulebook. Older three-day programs counted primary + secondary only, except
+// for CORE and UNILATERAL_LOWER. Carries are always presence-only.
+function countsAllTiers(sessions) {
+  return sessions.some(s => s.sessionType);
+}
+
+function countsTowardVolume(e, allTiers) {
+  if (e.category === 'CARRIES_LOADED') return false;
+  return allTiers || ALL_TIERS_CATS.has(e.category) || ['primary', 'main', 'secondary'].includes(e.type);
+}
+
 function calcWeekVolume(sessions) {
   const totals = {};
+  const allTiers = countsAllTiers(sessions);
   sessions.forEach(s => {
     (s.strength || []).forEach(e => {
       const cat = e.category || 'other';
-      if (!ALL_TIERS_CATS.has(cat) && !['primary', 'main', 'secondary'].includes(e.type)) return;
+      if (!countsTowardVolume(e, allTiers)) return;
       totals[cat] = (totals[cat] || 0) + (e.sets || 0);
     });
     if ((s.strength || []).some(e => e.category === 'CARRIES_LOADED'))
